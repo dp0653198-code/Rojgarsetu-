@@ -1,0 +1,8 @@
+{
+  "name": "Chhattisgarhi Free Fire MAX",
+  "description": "Play & Earn Real Cash Gaming Platform - 3D 1v1 One-Tap Duels & Clash Squad Tournaments, Spin & Win, Scratch Cards, Daily Cash Tasks, Speed Math Quiz, and Instant UPI & Bank Withdrawals!",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
